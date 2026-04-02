@@ -1,0 +1,1090 @@
+{
+  "root": {
+    "type": "root",
+    "children": [
+      {
+        "type": "text",
+        "id": "c3d4e5f6-a7b8-9012-cdef-123456789012",
+        "text": {
+          "ops": [
+            {
+              "insert": "Onboarding Documents & Resources"
+            },
+            {
+              "insert": "\n",
+              "attributes": {
+                "paragraph": true
+              }
+            }
+          ]
+        },
+        "format": null,
+        "collapsed": false,
+        "completed": false,
+        "children": [
+          {
+            "type": "text",
+            "id": "e9f0a1b2-c3d4-5678-3456-789012345678",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Employee Handbook",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@dtp01": {
+                "type": "Select",
+                "optionId": "policy"
+              },
+              "@url01": "https://company.com/handbook",
+              "@req01": {
+                "type": "Select",
+                "optionId": "yes"
+              },
+              "@dsc01": "Complete guide to company policies, benefits, and culture"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "f0a1b2c3-d4e5-6789-4567-890123456789",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Code of Conduct",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@dtp01": {
+                "type": "Select",
+                "optionId": "policy"
+              },
+              "@url01": "https://company.com/code-of-conduct",
+              "@req01": {
+                "type": "Select",
+                "optionId": "yes"
+              },
+              "@dsc01": "Ethics, professional behavior, and workplace standards"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "a1b2c3d4-e5f6-7890-5678-901234567890",
+            "text": {
+              "ops": [
+                {
+                  "insert": "IT Security & Password Policy",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@dtp01": {
+                "type": "Select",
+                "optionId": "policy"
+              },
+              "@url01": "https://company.com/it-security",
+              "@req01": {
+                "type": "Select",
+                "optionId": "yes"
+              },
+              "@dsc01": "Information security guidelines and best practices"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "b2c3d4e5-f6a7-8901-6789-012345678901",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Benefits Enrollment Guide",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@dtp01": {
+                "type": "Select",
+                "optionId": "guide"
+              },
+              "@url01": "https://company.com/benefits",
+              "@req01": {
+                "type": "Select",
+                "optionId": "yes"
+              },
+              "@dsc01": "Health insurance, retirement plans, and perks overview"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "c3d4e5f6-a7b8-9012-7890-123456789012",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Direct Deposit Form",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@dtp01": {
+                "type": "Select",
+                "optionId": "form"
+              },
+              "@url01": "https://company.com/forms/direct-deposit",
+              "@req01": {
+                "type": "Select",
+                "optionId": "yes"
+              },
+              "@dsc01": "Set up payroll direct deposit to bank account"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "d4e5f6a7-b8c9-0123-8901-234567890123",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Emergency Contact Form",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@dtp01": {
+                "type": "Select",
+                "optionId": "form"
+              },
+              "@url01": "https://company.com/forms/emergency-contact",
+              "@req01": {
+                "type": "Select",
+                "optionId": "yes"
+              },
+              "@dsc01": "Provide emergency contact information for records"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "e5f6a7b8-c9d0-1234-9012-345678901234",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Company Organization Chart",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@dtp01": {
+                "type": "Select",
+                "optionId": "resource"
+              },
+              "@url01": "https://company.com/org-chart",
+              "@req01": {
+                "type": "Select",
+                "optionId": "no"
+              },
+              "@dsc01": "Visual guide to company structure and leadership"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "f6a7b8c9-d0e1-2345-0123-456789012345",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Product Overview Training Video",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@dtp01": {
+                "type": "Select",
+                "optionId": "video"
+              },
+              "@url01": "https://company.com/training/product-overview",
+              "@req01": {
+                "type": "Select",
+                "optionId": "yes"
+              },
+              "@dsc01": "30-minute introduction to our products and services"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "a7b8c9d0-e1f2-3456-1234-567890123456",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Communication Tools Setup Guide",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@dtp01": {
+                "type": "Select",
+                "optionId": "guide"
+              },
+              "@url01": "https://company.com/guides/communication-tools",
+              "@req01": {
+                "type": "Select",
+                "optionId": "yes"
+              },
+              "@dsc01": "How to use Slack, Zoom, email, and project management tools"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "b8c9d0e1-f2a3-4567-2345-678901234567",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Remote Work Policy",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@dtp01": {
+                "type": "Select",
+                "optionId": "policy"
+              },
+              "@url01": "https://company.com/remote-work-policy",
+              "@req01": {
+                "type": "Select",
+                "optionId": "no"
+              },
+              "@dsc01": "Guidelines for remote work, hours, and communication"
+            },
+            "children": []
+          }
+        ]
+      }
+    ],
+    "fields": {
+      "@dtp01": {
+        "displayName": "Document Type",
+        "type": "Select",
+        "options": {
+          "policy": {
+            "id": "policy",
+            "name": "Policy",
+            "rank": "0",
+            "color": "#3b82f6"
+          },
+          "guide": {
+            "id": "guide",
+            "name": "Guide",
+            "rank": "1",
+            "color": "#8b5cf6"
+          },
+          "form": {
+            "id": "form",
+            "name": "Form",
+            "rank": "2",
+            "color": "#ec4899"
+          },
+          "resource": {
+            "id": "resource",
+            "name": "Resource",
+            "rank": "3",
+            "color": "#10b981"
+          },
+          "video": {
+            "id": "video",
+            "name": "Video Tutorial",
+            "rank": "4",
+            "color": "#f59e0b"
+          }
+        }
+      },
+      "@url01": {
+        "displayName": "Document URL",
+        "type": "string"
+      },
+      "@req01": {
+        "displayName": "Required",
+        "type": "Select",
+        "options": {
+          "yes": {
+            "id": "yes",
+            "name": "Yes",
+            "rank": "0",
+            "color": "#ef4444"
+          },
+          "no": {
+            "id": "no",
+            "name": "No",
+            "rank": "1",
+            "color": "#94a3b8"
+          }
+        }
+      },
+      "@dsc01": {
+        "displayName": "Description",
+        "type": "string"
+      }
+    },
+    "views": {
+      "list": {
+        "id": "list",
+        "type": "list",
+        "rank": "A",
+        "displayedFields": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7"
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A"
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F"
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N"
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V"
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c"
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k"
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s"
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t"
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u"
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF"
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF"
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x"
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y"
+          },
+          "/attributes/@dtp01": {
+            "id": "/attributes/@dtp01",
+            "fieldPath": "/attributes/@dtp01",
+            "rank": "z"
+          },
+          "/attributes/@url01": {
+            "id": "/attributes/@url01",
+            "fieldPath": "/attributes/@url01",
+            "rank": "zV"
+          },
+          "/attributes/@req01": {
+            "id": "/attributes/@req01",
+            "fieldPath": "/attributes/@req01",
+            "rank": "zk"
+          },
+          "/attributes/@dsc01": {
+            "id": "/attributes/@dsc01",
+            "fieldPath": "/attributes/@dsc01",
+            "rank": "zs"
+          }
+        }
+      },
+      "board": {
+        "id": "board",
+        "type": "board",
+        "rank": "B",
+        "displayedFields": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7"
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A"
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F"
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N"
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V"
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c"
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k"
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s"
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t"
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u"
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF"
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF"
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x"
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y"
+          },
+          "/attributes/@dtp01": {
+            "id": "/attributes/@dtp01",
+            "fieldPath": "/attributes/@dtp01",
+            "rank": "z"
+          },
+          "/attributes/@url01": {
+            "id": "/attributes/@url01",
+            "fieldPath": "/attributes/@url01",
+            "rank": "zV"
+          },
+          "/attributes/@req01": {
+            "id": "/attributes/@req01",
+            "fieldPath": "/attributes/@req01",
+            "rank": "zk"
+          },
+          "/attributes/@dsc01": {
+            "id": "/attributes/@dsc01",
+            "fieldPath": "/attributes/@dsc01",
+            "rank": "zs"
+          }
+        }
+      },
+      "mindmap": {
+        "id": "mindmap",
+        "type": "mindmap",
+        "rank": "D",
+        "displayedFields": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7"
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A"
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F"
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N"
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V"
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c"
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k"
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s"
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t"
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u"
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF"
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF"
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x"
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y"
+          },
+          "/attributes/@dtp01": {
+            "id": "/attributes/@dtp01",
+            "fieldPath": "/attributes/@dtp01",
+            "rank": "z"
+          },
+          "/attributes/@url01": {
+            "id": "/attributes/@url01",
+            "fieldPath": "/attributes/@url01",
+            "rank": "zV"
+          },
+          "/attributes/@req01": {
+            "id": "/attributes/@req01",
+            "fieldPath": "/attributes/@req01",
+            "rank": "zk"
+          },
+          "/attributes/@dsc01": {
+            "id": "/attributes/@dsc01",
+            "fieldPath": "/attributes/@dsc01",
+            "rank": "zs"
+          }
+        }
+      },
+      "orgchart": {
+        "id": "orgchart",
+        "type": "orgchart",
+        "rank": "E",
+        "displayedFields": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7"
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A"
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F"
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N"
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V"
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c"
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k"
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s"
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t"
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u"
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF"
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF"
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x"
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y"
+          },
+          "/attributes/@dtp01": {
+            "id": "/attributes/@dtp01",
+            "fieldPath": "/attributes/@dtp01",
+            "rank": "z"
+          },
+          "/attributes/@url01": {
+            "id": "/attributes/@url01",
+            "fieldPath": "/attributes/@url01",
+            "rank": "zV"
+          },
+          "/attributes/@req01": {
+            "id": "/attributes/@req01",
+            "fieldPath": "/attributes/@req01",
+            "rank": "zk"
+          },
+          "/attributes/@dsc01": {
+            "id": "/attributes/@dsc01",
+            "fieldPath": "/attributes/@dsc01",
+            "rank": "zs"
+          }
+        }
+      },
+      "gantt": {
+        "id": "gantt",
+        "type": "gantt",
+        "rank": "F",
+        "columns": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7",
+            "width": 480
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A",
+            "hidden": true
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F",
+            "hidden": true
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N",
+            "hidden": true
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V",
+            "hidden": true
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c",
+            "hidden": true
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k",
+            "hidden": true
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s",
+            "hidden": true
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t",
+            "hidden": true
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u",
+            "hidden": true
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF",
+            "hidden": true
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF",
+            "hidden": true
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x",
+            "hidden": true
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y",
+            "hidden": true
+          },
+          "/attributes/@dtp01": {
+            "id": "/attributes/@dtp01",
+            "fieldPath": "/attributes/@dtp01",
+            "rank": "z",
+            "hidden": false
+          },
+          "/attributes/@url01": {
+            "id": "/attributes/@url01",
+            "fieldPath": "/attributes/@url01",
+            "rank": "zV",
+            "hidden": false
+          },
+          "/attributes/@req01": {
+            "id": "/attributes/@req01",
+            "fieldPath": "/attributes/@req01",
+            "rank": "zk",
+            "hidden": false
+          },
+          "/attributes/@dsc01": {
+            "id": "/attributes/@dsc01",
+            "fieldPath": "/attributes/@dsc01",
+            "rank": "zs",
+            "hidden": false
+          }
+        }
+      },
+      "table": {
+        "id": "table",
+        "type": "table",
+        "rank": "V",
+        "columns": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7",
+            "width": 480
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A",
+            "hidden": true
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F",
+            "hidden": true
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N",
+            "hidden": true
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V",
+            "hidden": true
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c",
+            "hidden": true
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k",
+            "hidden": true
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s",
+            "hidden": true
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t",
+            "hidden": true
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u",
+            "hidden": true
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF",
+            "hidden": true
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF",
+            "hidden": true
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x",
+            "hidden": true
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y",
+            "hidden": true
+          },
+          "/attributes/@dtp01": {
+            "id": "/attributes/@dtp01",
+            "fieldPath": "/attributes/@dtp01",
+            "rank": "z",
+            "hidden": false
+          },
+          "/attributes/@url01": {
+            "id": "/attributes/@url01",
+            "fieldPath": "/attributes/@url01",
+            "rank": "zV",
+            "hidden": false
+          },
+          "/attributes/@req01": {
+            "id": "/attributes/@req01",
+            "fieldPath": "/attributes/@req01",
+            "rank": "zk",
+            "hidden": false
+          },
+          "/attributes/@dsc01": {
+            "id": "/attributes/@dsc01",
+            "fieldPath": "/attributes/@dsc01",
+            "rank": "zs",
+            "hidden": false
+          }
+        }
+      }
+    }
+  },
+  "preferences": {
+    "defaultView": "table",
+    "avatar": {
+      "type": "emoji",
+      "value": "📄"
+    }
+  }
+}

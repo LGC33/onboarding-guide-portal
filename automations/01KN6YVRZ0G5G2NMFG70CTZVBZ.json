@@ -1,0 +1,60 @@
+{
+  "version": "2",
+  "flowTitle": "Send Welcome Message to New Hire",
+  "trigger": {
+    "valid": false,
+    "displayName": "When New Employee Added",
+    "type": "PIECE_TRIGGER",
+    "settings": {
+      "pieceName": "@taskade/automade-internalpiece-taskade",
+      "pieceVersion": "BLANK",
+      "triggerName": "task.added",
+      "input": {}
+    }
+  },
+  "actions": [
+    {
+      "name": "d1e2f3a4-b5c6-d7e8-f9a0-bcdef1234567",
+      "valid": true,
+      "displayName": "Generate Personalized Welcome Message",
+      "type": "PIECE",
+      "settings": {
+        "pieceName": "@taskade/automade-internalpiece-openai",
+        "pieceVersion": "BLANK",
+        "actionName": "ai.generate",
+        "input": {
+          "input": "Employee Name: {{ trigger[\"nodeText\"] }}\nDepartment: Engineering\nStart Date: Next Monday",
+          "prompt": "Create a warm, personalized welcome message for a new employee. Include:\n- A friendly greeting using their name\n- Excitement about them joining the team\n- Brief overview of what to expect in their first week\n- Encouragement and reassurance\n- Information about their onboarding assistant\n\nKeep it warm, professional, and motivating. Make them feel valued and excited."
+        }
+      }
+    },
+    {
+      "name": "e3f4a5b6-c7d8-e9f0-a1b2-cdef12345678",
+      "valid": false,
+      "displayName": "Add Welcome Note to Employee Profile",
+      "type": "PIECE",
+      "settings": {
+        "pieceName": "@taskade/automade-internalpiece-taskade",
+        "pieceVersion": "BLANK",
+        "actionName": "task.create",
+        "input": {
+          "blockId": "{{ trigger[\"nodeId\"] }}",
+          "content": "📧 Welcome Message Sent:\n\n{{ d1e2f3a4-b5c6-d7e8-f9a0-bcdef1234567[\"result\"] }}",
+          "position": "beforeend",
+          "projectId": {
+            "type": "flow-template-variable-input-type",
+            "id": "D5YCuGwnTET2AYKQ"
+          }
+        }
+      }
+    }
+  ],
+  "variables": {
+    "D5YCuGwnTET2AYKQ": {
+      "id": "D5YCuGwnTET2AYKQ",
+      "rank": "V",
+      "type": "string",
+      "format": "taskade-project-id"
+    }
+  }
+}
